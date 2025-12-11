@@ -1,0 +1,39 @@
+# Retail Sales & Customer Analysis — Excel Project
+
+**Author:** Your Name  
+**Date:** 2025-XX-XX
+
+## Project Overview
+This repository contains an Excel-based data analysis and interactive dashboard built from a synthetic retail sales dataset. The project demonstrates data cleaning, PivotTable analysis, KPIs, and a presentation-quality dashboard.
+
+## Files
+- `excel_data_science_project.xlsx` — Excel workbook containing three sheets: **Sales**, **Customers**, **Products** and a Dashboard.
+- `dashboard_overview.png` — Screenshot of the main dashboard view.
+- `pivot_top10.png` — Screenshot of top 10 products chart.
+- `findings.pdf` — One-page summary of key insights and recommendations (optional).
+
+## Key Analyses & Features
+- Cleaned transactional sales data with calculated fields (SalesProfit, OrderMonth, IsReturned).
+- KPI sheet with Total Revenue, Total Orders, Average Order Value (AOV), Total Profit, Return Rate, Repeat Customers.
+- PivotTables and PivotCharts:
+  - Monthly revenue trend
+  - Revenue by product category
+  - Revenue by city and sales channel
+  - Top 10 products by revenue
+- Interactive Slicers and Timeline for filtering by Category, PaymentMethod, SalesChannel, and Date.
+- Simple RFM-style customer segmentation (Recency, Frequency, Monetary) on a separate sheet.
+
+## How to open
+1. Download `excel_data_science_project.xlsx`.
+2. Open in Microsoft Excel (2016 or later recommended) to view the interactive Dashboard and PivotTables. Enable content if Excel prompts.
+
+## Key findings (summary)
+- Example: Electronics and Stationery are top contributors to revenue.
+- Example: Repeat customers make up X% of orders but contribute Y% of revenue.
+- Recommendations: targeted loyalty offers for high-value customers; investigate return rates for specific products; prioritize top categories in marketing.
+
+## License
+This project is shared under the MIT License (or choose your preferred license).
+
+## Contact
+For questions or feedback: your.email@example.com
